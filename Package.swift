@@ -17,8 +17,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SmileCXWebRTC",
-            url: "https://github.com/smile-cx/webrtc-ios-scx/releases/download/159.0.0/SmileCXWebRTC-159.xcframework.zip",
-            checksum: "bce15f174d3b704a8c31fd9ee16bd1a6eb03af33db44ed889a2b5741b75d66cb"
+            url: "https://github.com/smile-cx/webrtc-ios-scx/releases/download/160.0.0/SmileCXWebRTC-160.xcframework.zip",
+            checksum: "befcedb190adc60dd1469ec45d80b2cec08ef7f0a4b26e98ea864088cd8c5820"
         )
     ]
 )
